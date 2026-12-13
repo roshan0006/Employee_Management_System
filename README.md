@@ -38,17 +38,17 @@ The initial admin is not an employee record. Create employee accounts through `P
 
 ## Main endpoints
 
-| Method | Path | Access |
-|---|---|---|
-| `POST` | `/api/v1/auth/token` | Public |
-| `GET` | `/api/v1/auth/me` | Authenticated |
-| `POST` | `/api/v1/employees` | Admin, HR |
-| `GET` | `/api/v1/employees` | Admin, HR |
-| `GET` | `/api/v1/employees/me` | Authenticated employee |
-| `GET` | `/api/v1/employees/{id}` | Admin, HR, or that employee |
-| `PATCH` | `/api/v1/employees/{id}` | Admin, HR |
-| `DELETE` | `/api/v1/employees/{id}` | Admin, HR (deactivates account) |
-| `GET` | `/api/v1/departments` | Authenticated |
-| `POST`, `PATCH`, `DELETE` | `/api/v1/departments...` | Admin, HR |
+| Method                    | Path                     | Access                          |
+| ------------------------- | ------------------------ | ------------------------------- |
+| `POST`                    | `/api/v1/auth/token`     | Public                          |
+| `GET`                     | `/api/v1/auth/me`        | Authenticated                   |
+| `POST`                    | `/api/v1/employees`      | Admin, HR                       |
+| `GET`                     | `/api/v1/employees`      | Admin, HR                       |
+| `GET`                     | `/api/v1/employees/me`   | Authenticated employee          |
+| `GET`                     | `/api/v1/employees/{id}` | Admin, HR, or that employee     |
+| `PATCH`                   | `/api/v1/employees/{id}` | Admin, HR                       |
+| `DELETE`                  | `/api/v1/employees/{id}` | Admin, HR (deactivates account) |
+| `GET`                     | `/api/v1/departments`    | Authenticated                   |
+| `POST`, `PATCH`, `DELETE` | `/api/v1/departments...` | Admin, HR                       |
 
 Employee list pagination accepts `offset` and `limit` (maximum 100). Optional `department_id` and `active` query parameters filter results. Department deletion is rejected while employees are assigned to it.
